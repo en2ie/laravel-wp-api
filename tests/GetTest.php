@@ -12,6 +12,11 @@ class GetTest extends PHPUnit_Framework_TestCase {
 
     protected static $wp;
 
+    public static function tearDownAfterClass()
+    {
+        self::$wp = null;
+    }
+
     public static function setUpBeforeClass()
     {
         $mock = new MockHandler([
