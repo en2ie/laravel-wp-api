@@ -7,17 +7,13 @@ use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Psr7\Response;
 use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\Exception\RequestException;
+use PHPUnit\Framework\TestCase;
 
-class GetTest extends PHPUnit_Framework_TestCase {
+class GetTest extends TestCase {
 
     protected static $wp;
 
-    public static function tearDownAfterClass()
-    {
-        self::$wp = null;
-    }
-
-    public static function setUpBeforeClass()
+    public static function setUpBeforeClass(): void
     {
         $mock = new MockHandler([
             new Response(200, ['X-WP-Total' => 2, 'X-WP-TotalPages' => 1], json_encode(['posts' => []])),

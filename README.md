@@ -2,7 +2,7 @@
 
 [![Build Status](https://travis-ci.org/threesquared/laravel-wp-api.svg?branch=master)](https://travis-ci.org/threesquared/laravel-wp-api) [![Latest Stable Version](https://poser.pugx.org/threesquared/laravel-wp-api/v/stable)](https://packagist.org/packages/threesquared/laravel-wp-api)
 
-Laravel 5 package for the [Wordpress JSON REST API](https://github.com/WP-API/WP-API)
+Laravel package for the [Wordpress JSON REST API](https://github.com/WP-API/WP-API). Supports Laravel 6-12 and PHP 8.1-8.4.
 
 ## Install
 

@@ -4,14 +4,6 @@ use Illuminate\Support\ServiceProvider;
 
 class LaravelWpApiServiceProvider extends ServiceProvider
 {
-
-    /**
-     * Indicates if loading of the provider is deferred.
-     *
-     * @var bool
-     */
-    protected $defer = false;
-
     /**
      * Bootstrap the application events.
      *
@@ -37,15 +29,5 @@ class LaravelWpApiServiceProvider extends ServiceProvider
                 $this->app['config']->get('wp-api.auth')
             );
         });
-    }
-
-    /**
-     * Get the services provided by the provider.
-     *
-     * @return array
-     */
-    public function provides()
-    {
-        return ['wp-api'];
     }
 }
